@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>まちリンク - 地域コミュニティ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&family=Yomogi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header class="topbar">
+      <div>
+        <h1>まちリンク</h1>
+        <p class="tag">ネットの街に、もうひとつのたまり場。</p>
+      </div>
+      <div class="town-select">
+        <label for="town">タウン選択</label>
+        <select id="town">
+          <option>東京・下町タウン</option>
+          <option>大阪・ミナミタウン</option>
+          <option>福岡・天神タウン</option>
+          <option>札幌・大通タウン</option>
+        </select>
+      </div>
+    </header>
+
+    <nav class="menu">
+      <button>はじめての方</button>
+      <button>まちリンクって？</button>
+      <button>マニュアル</button>
+      <button>コミュニティ</button>
+      <button>サポート</button>
+    </nav>
+
+    <main class="grid">
+      <aside class="left-col">
+        <section class="card login">
+          <h2>ログイン</h2>
+          <input type="text" placeholder="ID" />
+          <input type="password" placeholder="PASS" />
+          <button class="cta">ログイン</button>
+          <button class="ghost">無料登録</button>
+        </section>
+
+        <section class="card">
+          <h2>イベント</h2>
+          <ul>
+            <li>地域テーマ掲示板 5月特集スタート</li>
+            <li>夜ふかし雑談ルーム 開放中</li>
+            <li>ご近所サークル新規募集</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>お知らせ</h2>
+          <ul>
+            <li>メンテナンス: 毎週火曜 3:00-4:00</li>
+            <li>迷惑投稿の通報窓口を更新しました</li>
+          </ul>
+        </section>
+      </aside>
+
+      <section class="center-col">
+        <section class="hero card">
+          <div class="room">
+            <div class="avatar">🙂</div>
+            <div class="bubble">こんにちは。中野区の高校生です！</div>
+          </div>
+          <div class="stats">
+            <span>本日の書き込み: <strong>142</strong></span>
+            <span>オンライン: <strong>89人</strong></span>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <h2>ひとこと自己紹介</h2>
+            <button class="small">投稿する</button>
+          </div>
+          <ul class="feed" id="intro-feed"></ul>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <h2>地域掲示板</h2>
+            <button class="small">もっと見る</button>
+          </div>
+          <ul class="board" id="board-list"></ul>
+        </section>
+
+        <section class="card community-grid">
+          <div>
+            <h3>日記</h3>
+            <p>今日の出来事を気軽に投稿</p>
+          </div>
+          <div>
+            <h3>チャット</h3>
+            <p>深夜のゆる雑談ルーム</p>
+          </div>
+          <div>
+            <h3>サークル</h3>
+            <p>趣味でつながるローカル部活</p>
+          </div>
+          <div>
+            <h3>メル友募集</h3>
+            <p>近い世代で気軽に交流</p>
+          </div>
+        </section>
+      </section>
+
+      <aside class="right-col">
+        <section class="card">
+          <h2>新しく繋がった友達</h2>
+          <ul id="friends-list"></ul>
+        </section>
+
+        <section class="card">
+          <h2>人気サークル</h2>
+          <ul>
+            <li>90's J-POP同好会</li>
+            <li>地元ラーメン研究部</li>
+            <li>放課後ゲーム部</li>
+            <li>顔文字アーカイブ保存会</li>
+          </ul>
+        </section>
+
+        <section class="card safety">
+          <h2>安心して使うために</h2>
+          <p>年齢確認、通報、NG設定を強化した現代版コミュニティです。</p>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
